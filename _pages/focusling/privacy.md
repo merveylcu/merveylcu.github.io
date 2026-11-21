@@ -35,7 +35,7 @@ subtitle_tr: Focusling verilerinizi nasıl işler?
   <li data-i18n="privacy.local5">Whether Focusling Pro is active, so the app knows it right away when it starts.</li>
 </ul>
 
-<p data-i18n="privacy.localBody">This data is removed when you delete the app. It may be included in your device's own backups (iCloud or Google) depending on your device settings.</p>
+<p data-i18n="privacy.localBody">This data is removed when you delete the app. It may be included in your device's own backups (iCloud, Google or Huawei) depending on your device settings.</p>
 
 <h2 data-i18n="privacy.section4">4. Permissions</h2>
 
@@ -62,10 +62,10 @@ subtitle_tr: Focusling verilerinizi nasıl işler?
 <ul>
   <li data-i18n="privacy.cofocus2">The room code and a random member ID that the app makes anew for every room. It does not identify you or your device.</li>
   <li data-i18n="privacy.cofocus3">Your ling's look (growth stage, color and accessory), the focus length, when the round starts and when someone leaves it.</li>
-  <li data-i18n="privacy.cofocus4">A push notification token from Apple or Google, so the room can tell you when a friend joins, the round starts, someone leaves or the round ends.</li>
+  <li data-i18n="privacy.cofocus4">A push notification token from Apple, Google or Huawei, so the room can tell you when a friend joins, the round starts, someone leaves or the round ends.</li>
 </ul>
 <p data-i18n="privacy.cofocus5">There are no names, accounts or messages. The others in the room see only the lings and their status, never your push token. A room and everything in it, including the push tokens, is deleted at most 2 hours after its last activity.</p>
-<p data-i18n="privacy.cofocus6">Cloudflare processes your IP address to run the connection, and Apple (Apple Push Notification service) and Google (Firebase Cloud Messaging) deliver the notifications, each under its own privacy policy. On Android, Firebase Cloud Messaging starts only when you use a room, and Firebase Analytics is turned off. Nothing is used for advertising, sold or shared.</p>
+<p data-i18n="privacy.cofocus6">Cloudflare processes your IP address to run the connection, and Apple (Apple Push Notification service), Google (Firebase Cloud Messaging) or, on Huawei phones without Google services, Huawei (HMS Push Kit) deliver the notifications, each under its own privacy policy. On Android, Firebase Cloud Messaging or HMS Push Kit starts only when you use a room, and Firebase Analytics is turned off. Nothing is used for advertising, sold or shared.</p>
 
 <h2 data-i18n="privacy.sectionLiveActivity">7. Live Activity on iPhone</h2>
 
@@ -84,18 +84,18 @@ subtitle_tr: Focusling verilerinizi nasıl işler?
 
 <h2 data-i18n="privacy.section5">10. Purchases</h2>
 
-<p data-i18n="privacy.purchases1">Focusling Pro is sold through the App Store and Google Play. Payment, billing and your purchase history are handled entirely by Apple or Google under their own privacy policies; we never receive your payment details.</p>
-<p data-i18n="privacy.purchases2">The app checks with the store on your device whether Pro is active. Google Play's billing services may process purchase and device information as described in Google's privacy policy.</p>
+<p data-i18n="privacy.purchases1">Focusling Pro is sold through the App Store, Google Play and, on Huawei phones, AppGallery (Huawei In-App Purchases). Payment, billing and your purchase history are handled entirely by Apple, Google or Huawei under their own privacy policies; we never receive your payment details.</p>
+<p data-i18n="privacy.purchases2">The app checks with the store on your device whether Pro is active. Google Play's and Huawei's billing services may process purchase and device information as described in their privacy policies.</p>
 
 <h2 data-i18n="privacy.section6">11. Children</h2>
 
-<p data-i18n="privacy.children">Focusling does not collect personal data from anyone, including children. In-app purchases are subject to the parental controls of the App Store and Google Play.</p>
+<p data-i18n="privacy.children">Focusling does not collect personal data from anyone, including children. In-app purchases are subject to the parental controls of the App Store, Google Play and AppGallery.</p>
 
 <h2 data-i18n="privacy.section7">12. Your choices</h2>
 
 <ul>
   <li data-i18n="privacy.choice1">You can turn off notifications, app blocking and saving to Apple Health or Health Connect in the app or in your device settings.</li>
-  <li data-i18n="privacy.choice2">You can manage or cancel a Pro subscription in the App Store or Google Play.</li>
+  <li data-i18n="privacy.choice2">You can manage or cancel a Pro subscription in the App Store, Google Play or AppGallery.</li>
   <li data-i18n="privacy.choice4">You can leave a room at any time; turning off notifications for Focusling stops room alerts.</li>
   <li data-i18n="privacy.choice5">On iPhone, you can turn off Live Activities for Focusling in Settings.</li>
   <li data-i18n="privacy.choice3">You can delete all your Focusling data by deleting the app.</li>
@@ -105,4 +105,4 @@ subtitle_tr: Focusling verilerinizi nasıl işler?
 
 <p data-i18n="privacy.changes">If Focusling's handling of data changes, we will update this page with a new effective date.</p>
 
-<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span data-i18n="privacy.effectiveDate">November 20, 2026</span></p>
+<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span data-i18n="privacy.effectiveDate">November 21, 2026</span></p>

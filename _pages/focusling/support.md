@@ -30,7 +30,7 @@ subtitle_tr: Focusling ile ilgili yardıma mı ihtiyacınız var?
 <h2 data-i18n="support.commonTitle">Common topics</h2>
 
 <ul>
-  <li data-i18n-html="support.common1"><strong>Focusling Pro:</strong> If you reinstalled the app or changed phones, open the Pro screen and tap <strong>Restore purchases</strong>. Use the same Apple ID or Google account you bought with. Cancellations and refunds are handled by the App Store or Google Play.</li>
+  <li data-i18n-html="support.common1"><strong>Focusling Pro:</strong> If you reinstalled the app or changed phones, open the Pro screen and tap <strong>Restore purchases</strong>. Use the same Apple ID, Google account or HUAWEI ID you bought with. Cancellations and refunds are handled by the App Store, Google Play or AppGallery.</li>
   <li data-i18n-html="support.common2"><strong>Late or missing alerts:</strong> Make sure notifications are allowed for Focusling. On Android, also allow alarms &amp; reminders and turn off battery optimization for the app.</li>
   <li data-i18n-html="support.common3"><strong>App blocking:</strong> On iPhone, allow Screen Time access when asked. On Android, allow usage access and "display over other apps" from the app's blocking settings.</li>
   <li data-i18n-html="support.common4"><strong>Widgets:</strong> After an update, a widget may need to be removed and added again.</li>

@@ -28,8 +28,8 @@ subtitle_tr: Focusling kullanım kuralları.
 
 <h2 data-i18n="terms.section4">4. Focusling Pro</h2>
 <p data-i18n="terms.pro1">Focusling Pro is optional. It is offered as a monthly subscription or a yearly subscription with a free trial for eligible new subscribers. Prices are shown in the app and in the store before you buy.</p>
-<p data-i18n="terms.pro2">Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends. If you cancel during the free trial, you will not be charged. You can manage or cancel subscriptions in your App Store or Google Play account settings.</p>
-<p data-i18n="terms.pro3">Payments, renewals, cancellations and refunds are handled by Apple or Google and are subject to their policies. You can restore earlier purchases from the paywall with "Restore purchases".</p>
+<p data-i18n="terms.pro2">Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends. If you cancel during the free trial, you will not be charged. You can manage or cancel subscriptions in your App Store, Google Play or AppGallery (HUAWEI ID) account settings.</p>
+<p data-i18n="terms.pro3">Payments, renewals, cancellations and refunds are handled by Apple, Google or Huawei and are subject to their policies. You can restore earlier purchases from the paywall with "Restore purchases".</p>
 
 <h2 data-i18n="terms.section5">5. Your data</h2>
 <p data-i18n="terms.data">Your sessions, tasks and settings are stored only on your device. We cannot recover them if you delete the app or lose your device.</p>
@@ -47,4 +47,4 @@ subtitle_tr: Focusling kullanım kuralları.
 <p data-i18n-html="terms.contact">For legal or support questions, contact: <a href="mailto:focuslingapp@gmail.com">focuslingapp@gmail.com</a>.</p>
 
 <p><strong data-i18n="terms.developerLabel">Developer:</strong> <span>Merve Pekyürek</span><br>
-<strong data-i18n="terms.effectiveLabel">Effective date:</strong> <span data-i18n="terms.effectiveDate">October 22, 2026</span></p>
+<strong data-i18n="terms.effectiveLabel">Effective date:</strong> <span data-i18n="terms.effectiveDate">November 21, 2026</span></p>
