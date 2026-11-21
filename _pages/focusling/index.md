@@ -16,6 +16,8 @@ comments: false
     <span data-i18n="hero.lead">Focusling is a pomodoro timer with a companion called your ling. Every focus session you finish helps it grow, from a seed to a sage. No account, no ads, no tracking: your history stays on your device.</span>
   </p>
   <div class="fw-hero-actions">
+    <!-- Google Play button once the app is out of closed testing; AppGallery once it is listed. -->
+    <a href="https://apps.apple.com/app/id6826449534" class="fw-btn-primary" data-i18n="hero.appstore">Download on the App Store</a>
     <a href="/focusling/support" class="fw-btn-outline" data-i18n="hero.support">Get Support</a>
     <a href="/focusling/privacy" class="fw-btn-outline" data-i18n="hero.privacy">Privacy Policy</a>
     <a href="/focusling/terms" class="fw-btn-outline" data-i18n="hero.terms">Terms of Use</a>
