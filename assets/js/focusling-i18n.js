@@ -22,6 +22,7 @@
       "hero.title": "Küçük bir dostla<br>sakin bir odak sayacı.",
       "hero.lead": "Focusling, ling adında bir yol arkadaşıyla gelen bir pomodoro sayacı. Bitirdiğin her odak onu büyütür; tohumdan bilgeliğe. Hesap yok, reklam yok, takip yok: geçmişin cihazında kalır.",
       "hero.appstore": "App Store’dan İndir",
+      "hero.googleplay": "Google Play’den İndir",
       "hero.support": "Destek Al",
       "hero.privacy": "Gizlilik Politikası",
       "hero.terms": "Kullanım Koşulları",
