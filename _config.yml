@@ -1,7 +1,7 @@
 # Site
 name: "merveylcu"
 title: "merveylcu"
-description: "Mobile developer building apps for Android & iOS."
+description: "Merve Pekyürek, Senior Android Developer in Istanbul. Kotlin, Jetpack Compose, Kotlin Multiplatform and SwiftUI. Maker of FlipWordy, Focusling and Dracora."
 logo: 'assets/images/ic_app_logo.webp'
 favicon: 'assets/images/ic_app_logo.webp'
 url: "https://merveylcu.github.io"   # absolute og:image URLs in link previews
@@ -18,7 +18,7 @@ authors:
     name: Merve Pekyürek
     display_name: Merve Pekyürek
     email: flipwordy@gmail.com
-    description: "Developer of FlipWordy, an English vocabulary learning app."
+    description: "Senior Android Developer, maker of FlipWordy, Focusling and Dracora."
 
 # Plugins
 plugins:

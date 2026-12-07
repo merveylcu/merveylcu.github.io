@@ -518,6 +518,139 @@ a {
   }
 }
 
+.fw-personal-hero {
+  .fw-personal-role {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--fw-primary);
+    margin-bottom: 14px;
+
+    span { color: var(--fw-muted); margin: 0 4px; }
+  }
+
+  .fw-personal-bio {
+    max-width: 680px;
+    line-height: 1.65;
+  }
+
+  .fw-personal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+.fw-personal-about {
+  max-width: 760px;
+  margin-bottom: 40px;
+
+  p {
+    color: var(--fw-muted);
+    font-size: 0.98rem;
+    line-height: 1.7;
+    margin-bottom: 14px;
+  }
+
+  strong { color: var(--fw-text); }
+}
+
+.fw-personal-timeline {
+  margin-bottom: 40px;
+}
+
+.fw-personal-job {
+  background: var(--fw-surface);
+  border: 1px solid var(--fw-border);
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin-bottom: 14px;
+
+  .fw-personal-job-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4px 16px;
+    margin-bottom: 8px;
+  }
+
+  .fw-personal-job-title {
+    font-size: 1rem;
+    color: var(--fw-muted);
+
+    strong { color: var(--fw-text); font-weight: 800; }
+  }
+
+  .fw-personal-job-date {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--fw-muted);
+    white-space: nowrap;
+  }
+
+  ul {
+    margin: 0 0 6px;
+    padding-left: 18px;
+  }
+
+  li {
+    color: var(--fw-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 4px;
+  }
+
+  .fw-personal-job-link {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--fw-primary);
+  }
+
+  &.fw-personal-edu {
+    margin-bottom: 48px;
+
+    .fw-personal-job-head { margin-bottom: 0; }
+  }
+}
+
+.fw-personal-skills {
+  margin-bottom: 40px;
+}
+
+.fw-personal-skill-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--fw-border);
+
+  &:last-child { border-bottom: none; }
+}
+
+.fw-personal-skill-label {
+  flex: 0 0 190px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--fw-text);
+}
+
+.fw-personal-chips {
+  flex: 1 1 300px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  span {
+    padding: 3px 11px;
+    border-radius: 999px;
+    background: var(--fw-primary-soft);
+    color: var(--fw-primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+}
+
 .fw-section-label {
   font-size: 0.72rem;
   font-weight: 700;
