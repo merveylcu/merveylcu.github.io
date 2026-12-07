@@ -11,9 +11,9 @@ comments: false
     <img src="/assets/images/dracora_logo.png" alt="Dracora">
     <span data-i18n="hero.eyebrow">Dragon Logic Puzzle</span>
   </div>
-  <h1 data-i18n-html="hero.title">Calm dragon logic puzzles,<br>one dragon at a time.</h1>
+  <h1 data-i18n-html="hero.title">Dragon logic puzzles,<br>one dragon at a time.</h1>
   <p class="fw-hero-lead">
-    <span data-i18n="hero.lead">Dracora is a calm Star Battle style logic puzzle told through gentle, original illustrated dragons. Place dragons so that every row, column and colored region holds exactly the right number of them, and no two dragons touch. No account needed: your progress stays on your device.</span>
+    <span data-i18n="hero.lead">Dracora is a Star Battle style logic puzzle told through gentle, original illustrated dragons. Place dragons so that every row, column and colored region holds exactly the right number of them, and no two dragons touch. No account needed: your progress stays on your device.</span>
   </p>
   <div class="fw-hero-actions">
     <a href="/dracora/support" class="fw-btn-outline" data-i18n="hero.support">Get Support</a>
@@ -40,8 +40,8 @@ comments: false
     <div class="col-md-4 mb-4">
       <div class="fw-card">
         <div class="fw-card-icon fw-card-icon-yellow">{% include svg-icon.html name="shield" size="22" %}</div>
-        <h5 data-i18n="feature.private.title">Calm and fair</h5>
-        <p data-i18n="feature.private.body">Free to play with a few calm ads, never on the board while you think. Dracora Pro removes all ads. No account, and your progress stays on your device.</p>
+        <h5 data-i18n="feature.private.title">Fair and private</h5>
+        <p data-i18n="feature.private.body">Free to play with a few ads, never on the board while you think. Dracora Pro removes all ads. No account, and your progress stays on your device.</p>
       </div>
     </div>
   </div>
@@ -54,7 +54,7 @@ comments: false
     <li data-i18n="offers.item2">Each level earns one to three scales, based on how cleanly you solved it.</li>
     <li data-i18n="offers.item3">Puzzles graded by the techniques they need, so difficulty grows in a way you can feel.</li>
     <li data-i18n="offers.item4">A new puzzle every day. Solve it to keep your nest streak warm; a free nest blanket can protect your streak once in a while.</li>
-    <li data-i18n="offers.item5">Your nest: collect eggs as you play and fill your nest with friendly, calm dragons at your own pace.</li>
+    <li data-i18n="offers.item5">Your nest: collect eggs as you play and fill your nest with friendly dragons at your own pace.</li>
     <li data-i18n="offers.item6">Light and dark looks, gentle haptics and a reduce motion option.</li>
   </ul>
 </div>
