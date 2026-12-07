@@ -14,6 +14,8 @@ subtitle_de: So verarbeitet FlipWordy Ihre Daten.
 subtitle_fr: Comment FlipWordy traite vos données.
 ---
 
+<p lang="zh-CN"><a href="{{ '/flipwordy/privacy-zh' | relative_url }}">中文版</a></p>
+
 <p data-i18n="privacy.intro">This Privacy Policy explains what information FlipWordy collects, how it is used, and what choices you have when using the app.</p>
 
 <h2 data-i18n="privacy.section1">1. Who we are</h2>
@@ -59,6 +61,9 @@ subtitle_fr: Comment FlipWordy traite vos données.
   <li>Google Play Billing</li>
   <li>App Store (StoreKit)</li>
   <li data-i18n="privacy.thirdParty7">Firebase Crashlytics (Google) for crash reporting</li>
+  <li>HUAWEI Ads (Petal Ads)</li>
+  <li>HUAWEI In-App Purchases (IAP)</li>
+  <li>HUAWEI AppGallery Kit</li>
 </ul>
 
 <p data-i18n="privacy.thirdPartyBody">These services may collect device, network, consent, purchase, and usage information as necessary to provide authentication, advertising, billing, crash reporting, fraud prevention, and related platform features.</p>
@@ -81,7 +86,7 @@ subtitle_fr: Comment FlipWordy traite vos données.
 <ul>
   <li data-i18n="privacy.choice1">You can use certain parts of FlipWordy as a guest.</li>
   <li data-i18n="privacy.choice2">You can disable notifications in the app or in your device settings.</li>
-  <li data-i18n="privacy.choice3">You can manage or cancel subscriptions through Google Play or the App Store.</li>
+  <li data-i18n="privacy.choice3">You can manage or cancel subscriptions through Google Play, HUAWEI AppGallery or the App Store.</li>
   <li data-i18n="privacy.choice4">You can delete your in-app account and associated local app records from the Profile area of the app.</li>
 </ul>
 
@@ -93,4 +98,4 @@ subtitle_fr: Comment FlipWordy traite vos données.
 
 <p data-i18n="privacy.changes">We may update this Privacy Policy from time to time. The latest version will always be posted on this page with an updated effective date.</p>
 
-<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span>October 13, 2026</span></p>
+<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span>December 7, 2026</span></p>
