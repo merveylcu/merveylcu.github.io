@@ -17,9 +17,7 @@ comments: false
   </p>
   <div class="fw-hero-actions">
     <a href="https://apps.apple.com/app/id6826449534" class="fw-btn-primary" data-i18n="hero.appstore">Download on the App Store</a>
-    <!-- Ready for Google Play production (the closed-testing page isn't public): remove the comment marks to show it.
     <a href="https://play.google.com/store/apps/details?id=app.focusling" class="fw-btn-primary" data-i18n="hero.googleplay">Get it on Google Play</a>
-    -->
     <!-- AppGallery once it is listed. -->
     <a href="/focusling/support" class="fw-btn-outline" data-i18n="hero.support">Get Support</a>
     <a href="/focusling/privacy" class="fw-btn-outline" data-i18n="hero.privacy">Privacy Policy</a>
