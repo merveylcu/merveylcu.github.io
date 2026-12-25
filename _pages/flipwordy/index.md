@@ -18,6 +18,8 @@ comments: false
     <span data-i18n="hero.lead">FlipWordy makes daily word practice simple, focused, and sustainable. Learn 7,800+ words from A1 to C2, review them with flashcards, and keep the habit going with reminders, Home Screen and Lock Screen widgets, and Apple Watch.</span>
   </p>
   <div class="fw-hero-actions">
+    <a href="https://apps.apple.com/app/id6767936033" class="fw-btn-primary" data-i18n="hero.appstore">Download on the App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.merveylcu.flipwordy" class="fw-btn-primary" data-i18n="hero.googleplay">Get it on Google Play</a>
     <a href="/flipwordy/support" class="fw-btn-outline" data-i18n="hero.support">Get Support</a>
     <a href="/flipwordy/privacy" class="fw-btn-outline" data-i18n="hero.privacy">Privacy Policy</a>
     <a href="/flipwordy/terms" class="fw-btn-outline" data-i18n="hero.terms">Terms of Use</a>
