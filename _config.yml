@@ -20,6 +20,9 @@ authors:
     email: flipwordy@gmail.com
     description: "Senior Android Developer, maker of FlipWordy, Focusling and Dracora."
 
+# Contact address on the Mandalog pages
+mandalog_email: "MANDALOG_EMAIL_MISSING"
+
 # Plugins
 plugins:
   - jekyll-paginate
@@ -70,3 +73,7 @@ defaults:
       path: "_pages/dracora"
     values:
       image: /assets/images/dracora_logo.png
+  - scope:
+      path: "_pages/mandalog"
+    values:
+      image: /assets/images/mandalog_logo.png

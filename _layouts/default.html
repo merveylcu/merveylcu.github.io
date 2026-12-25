@@ -31,7 +31,7 @@
 
 {% comment %} Each app's pages (/focusling/..., /dracora/...) use that app's icon, so shared links don't show FlipWordy's. {% endcomment %}
 {% assign url_app = page.url | split: '/' | where_exp: "s", "s != ''" | first %}
-{% if url_app == 'focusling' or url_app == 'dracora' %}
+{% if url_app == 'focusling' or url_app == 'dracora' or url_app == 'mandalog' %}
   {% assign app_icon = '/assets/images/' | append: url_app | append: '_logo.png' %}
 {% else %}
   {% assign app_icon = '/assets/images/ic_app_logo.webp' %}
@@ -139,6 +139,14 @@ ga('send', 'pageview');
                 <a class="nav-link" href="{{ site.baseurl }}/dracora/" data-i18n="nav.dracora">Dracora</a>
                 </li>
 
+                {% if page.url contains "/mandalog" %}
+                <li class="nav-item active">
+                {% else %}
+                <li class="nav-item">
+                {% endif %}
+                <a class="nav-link" href="{{ site.baseurl }}/mandalog/" data-i18n="nav.mandalog">Mandalog</a>
+                </li>
+
             </ul>
 
         <!-- End Menu -->
@@ -171,7 +179,7 @@ ga('send', 'pageview');
                 Copyright © {{ site.time | date: "%Y" }} {{ site.name }}
             </div>
             <div class="col-md-6 col-sm-6 text-center text-lg-right">
-                {% if page.url contains "/focusling" %}{% assign app = "focusling" %}{% elsif page.url contains "/dracora" %}{% assign app = "dracora" %}{% else %}{% assign app = "flipwordy" %}{% endif %}
+                {% if page.url contains "/focusling" %}{% assign app = "focusling" %}{% elsif page.url contains "/dracora" %}{% assign app = "dracora" %}{% elsif page.url contains "/mandalog" %}{% assign app = "mandalog" %}{% else %}{% assign app = "flipwordy" %}{% endif %}
                 <a href="{{ site.baseurl }}/{{ app }}/privacy" data-i18n="footer.privacy">Privacy</a> &nbsp;·&nbsp;
                 {% unless app == "dracora" %}<a href="{{ site.baseurl }}/{{ app }}/terms" data-i18n="footer.terms">Terms</a> &nbsp;·&nbsp;
                 {% endunless %}                <a href="{{ site.baseurl }}/{{ app }}/support" data-i18n="footer.support">Support</a>
@@ -195,6 +203,7 @@ ga('send', 'pageview');
 <script src="{{ site.baseurl }}/assets/js/flipwordy-i18n.js"></script>
 <script src="{{ site.baseurl }}/assets/js/focusling-i18n.js"></script>
 <script src="{{ site.baseurl }}/assets/js/dracora-i18n.js"></script>
+<script src="{{ site.baseurl }}/assets/js/mandalog-i18n.js"></script>
 
 {% if site.lazyimages == "enabled" %}
 <script src="{{ site.baseurl }}/assets/js/lazyload.js"></script>

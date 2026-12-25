@@ -17,6 +17,10 @@ Merveylcu GitHub Pages sitesi. Ana sayfa kişisel profil alanını, `FlipWordy` 
 | Dracora | `/dracora/` |
 | Dracora Privacy Policy | `/dracora/privacy` |
 | Dracora Support | `/dracora/support` |
+| Mandalog | `/mandalog/` |
+| Mandalog Privacy Policy | `/mandalog/privacy` |
+| Mandalog Terms of Use | `/mandalog/terms` |
+| Mandalog Support | `/mandalog/support` |
 
 ## Özellikler
 

@@ -1,0 +1,56 @@
+// ============================================================
+// Mandalog — ink, paper, matte gold and the icon's terracotta on its own pages
+// (layout and type are inherited from the site)
+// ============================================================
+
+body[data-page-url^="/mandalog"] {
+  --fw-primary:          #1D2647;
+  --fw-primary-soft:     #F5ECD7;
+  --fw-primary-light:    #DDD9D0;
+  --fw-mint:             #F5ECD7;
+  --fw-mint-soft:        #E8EBF5;
+  --fw-bg:               #FCF9F4;
+  --fw-surface-soft:     #F0EDE9;
+  --fw-text:             #1D2647;
+  --fw-muted:            #5B5C66;
+  --fw-border:           #DDD9D0;
+  --fw-hero-text:        #1D2647;
+  --fw-hero-muted:       rgba(29, 38, 71, 0.86);
+  --fw-hero-shadow:      0 10px 24px rgba(165, 88, 58, 0.14);
+  --fw-hero-background:  linear-gradient(135deg, #F8F0DE 0%, #EFC9B4 100%);
+}
+
+html[data-theme="dark"] body[data-page-url^="/mandalog"] {
+  --fw-primary:          #E3C48A;
+  --fw-primary-soft:     #2B3150;
+  --fw-primary-light:    #3A4163;
+  --fw-mint:             #E3C48A;
+  --fw-mint-soft:        #2B3150;
+  --fw-bg:               #14182A;
+  --fw-surface:          #1E2338;
+  --fw-surface-soft:     #262C45;
+  --fw-text:             #EFEBE2;
+  --fw-muted:            #B3B5C4;
+  --fw-border:           #343A57;
+  --fw-hero-text:        #1D2647;
+  --fw-hero-muted:       rgba(29, 38, 71, 0.86);
+  --fw-hero-background:  linear-gradient(135deg, #F8F0DE 0%, #EFC9B4 100%);
+}
+
+body[data-page-url^="/mandalog"] .fw-card-icon-mint   { color: #1D2647; }
+body[data-page-url^="/mandalog"] .fw-card-icon-yellow { background: #F6DDD0; color: #8A4429; }
+html[data-theme="dark"] body[data-page-url^="/mandalog"] .fw-card-icon-mint   { color: #E3C48A; }
+html[data-theme="dark"] body[data-page-url^="/mandalog"] .fw-card-icon-yellow { background: #2B3150; color: #EFB79C; }
+
+body[data-page-url^="/mandalog"] a:hover { color: #A5583A; }
+html[data-theme="dark"] body[data-page-url^="/mandalog"] a:hover { color: #EFB79C; }
+
+body[data-page-url^="/mandalog"] .md-soon {
+  flex-basis: 100%;
+  color: var(--fw-hero-text);
+  font-weight: 700;
+}
+
+.fw-project-card-mandalog .fw-project-card-cover {
+  background: linear-gradient(135deg, #F5ECD7 0%, #C9785A 100%);
+}
