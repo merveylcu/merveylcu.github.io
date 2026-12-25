@@ -25,7 +25,7 @@ subtitle_tr: Mandalog kullanım kuralları.
 <h2 data-i18n="terms.section3">3. Your work and ours</h2>
 
 <ul>
-  <li data-i18n="terms.work1">The mandalas you draw and the notes you write are yours. You may print, share and use them as you like.</li>
+  <li data-i18n="terms.work1">The mandalas you draw and the notes you write are yours. You may print, share, sell and otherwise use the mandalas you draw as you like, also commercially.</li>
   <li data-i18n="terms.work2">The patterns, example mandalas, concept cards, articles and journeys in the app belong to Mandalog. You may paint the patterns and share or print the result for personal use, but not sell or republish the patterns or texts themselves.</li>
 </ul>
 

@@ -59,7 +59,7 @@
       "terms.section2": "2. Lisans",
       "terms.license": "Size, uygulamayı kişisel ve ticari olmayan amaçlarla kullanmanız için sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans verilir. Uygulamayı App Store'dan indirdiyseniz Apple'ın <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi</a> de geçerlidir.",
       "terms.section3": "3. Sizin çalışmalarınız ve bizimkiler",
-      "terms.work1": "Çizdiğiniz mandalalar ve yazdığınız notlar sizindir. Onları istediğiniz gibi bastırabilir, paylaşabilir ve kullanabilirsiniz.",
+      "terms.work1": "Çizdiğiniz mandalalar ve yazdığınız notlar sizindir. Kendi çizdiğiniz mandalaları ticari amaçla da olmak üzere istediğiniz gibi bastırabilir, paylaşabilir, satabilir ve kullanabilirsiniz.",
       "terms.work2": "Uygulamadaki desenler, örnek mandalalar, kavram kartları, yazılar ve yolculuklar Mandalog'a aittir. Desenleri boyayabilir, sonucu kişisel amaçla paylaşabilir ve bastırabilirsiniz; ancak desenlerin ya da metinlerin kendisini satamaz veya yeniden yayımlayamazsınız.",
       "terms.section4": "4. Kabul edilebilir kullanım",
       "terms.use1": "Uygulamayı kötüye kullanmayın, tersine mühendislik yapmayın, işleyişini bozmayın ve satın alma denetimlerini aşmaya çalışmayın.",
