@@ -21,6 +21,8 @@
       "hero.eyebrow": "Ejderha Mantık Bulmacası",
       "hero.title": "Ejderhalı mantık bulmacaları,<br>her seferinde bir ejderha.",
       "hero.lead": "Dracora, nazik ve özgün çizimli ejderhalarla anlatılan bir Star Battle tarzı mantık bulmacasıdır. Her satır, sütun ve renkli bölgede tam olması gereken sayıda ejderha olacak, hiçbir ejderha bir diğerine değmeyecek şekilde ejderhaları yerleştirin. Hesap gerekmez: ilerlemeniz cihazınızda kalır.",
+      "hero.appstore": "App Store’dan İndir",
+      "hero.googleplay": "Google Play’den İndir",
       "hero.support": "Destek Al",
       "hero.privacy": "Gizlilik Politikası",
       "feature.rules.title": "Akılda tutulacak tek kural",

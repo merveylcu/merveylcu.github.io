@@ -16,6 +16,8 @@ comments: false
     <span data-i18n="hero.lead">Dracora is a Star Battle style logic puzzle told through gentle, original illustrated dragons. Place dragons so that every row, column and colored region holds exactly the right number of them, and no two dragons touch. No account needed: your progress stays on your device.</span>
   </p>
   <div class="fw-hero-actions">
+    <a href="https://apps.apple.com/app/id6838066567" class="fw-btn-primary" data-i18n="hero.appstore">Download on the App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=app.dracora" class="fw-btn-primary" data-i18n="hero.googleplay">Get it on Google Play</a>
     <a href="/dracora/support" class="fw-btn-outline" data-i18n="hero.support">Get Support</a>
     <a href="/dracora/privacy" class="fw-btn-outline" data-i18n="hero.privacy">Privacy Policy</a>
   </div>
