@@ -71,6 +71,7 @@ subtitle_fr: Comment FlipWordy traite vos données.
 <h2 data-i18n="privacy.section5">5. Ads and subscriptions</h2>
 
 <p data-i18n="privacy.ads1">FlipWordy may display banner, interstitial, and rewarded ads. If available in your region, you may also see a consent form asking whether you agree to certain types of personalized advertising. On iPhone and iPad, FlipWordy asks for permission through Apple's App Tracking Transparency; if you decline, your device's advertising identifier is not shared for personalized ads. On Android, ads may use your device's advertising ID; you can reset or delete it, or opt out of personalized ads, in your device's Google settings.</p>
+<p data-i18n="privacy.ads3">Where a consent form applies to you, you can review or change your choice at any time in the app under Settings → Privacy choices. This option is available from version 1.3.8 on iPhone and iPad and version 1.0.10 on Android (Google Play).</p>
 <p data-i18n="privacy.ads2">If you purchase a Premium subscription, FlipWordy stores the subscription state needed to unlock advanced words and disable ads while the subscription is active.</p>
 
 <h2 data-i18n="privacy.section6">6. Notifications, widgets, and Apple Watch</h2>
@@ -98,4 +99,4 @@ subtitle_fr: Comment FlipWordy traite vos données.
 
 <p data-i18n="privacy.changes">We may update this Privacy Policy from time to time. The latest version will always be posted on this page with an updated effective date.</p>
 
-<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span>December 7, 2026</span></p>
+<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span>December 26, 2026</span></p>
