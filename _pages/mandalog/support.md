@@ -32,7 +32,7 @@ subtitle_tr: Mandalog ile ilgili yardıma mı ihtiyacınız var?
 
 <ul>
   <li data-i18n-html="support.common1"><strong>Mandalog Plus:</strong> If you reinstalled the app or changed devices, open the Mandalog Plus page and tap <strong>Restore purchases</strong>, with the same Apple or Google account you bought with. Cancellations and refunds are handled by the App Store or Google Play.</li>
-  <li data-i18n-html="support.common2"><strong>New device:</strong> Your journal is only on your device. Before you change devices, save an encrypted backup file (Settings, Your data; making one is part of Plus) and restore it on the new one. Restoring is free.</li>
+  <li data-i18n-html="support.common2"><strong>New device:</strong> Your journal is only on your device. Before you change devices, save an encrypted backup file (Settings, Your data; making one is part of Plus) and restore it on the new one. Restoring is free. Between two devices with Android 12 or newer, the direct transfer during setup can also move it, without Plus.</li>
   <li data-i18n-html="support.common3"><strong>Forgotten backup password:</strong> Nobody can open the file without it, including us. If the journal is still on your device, make a new backup file with a new password.</li>
   <li data-i18n-html="support.common4"><strong>No reminder:</strong> Make sure notifications are allowed for Mandalog in your device settings. On Android it can arrive a few minutes late.</li>
   <li data-i18n-html="support.common5"><strong>Pencil and finger:</strong> After you use a pencil, fingers only zoom and move the page. You can turn drawing with a finger back on from the tools on the canvas.</li>

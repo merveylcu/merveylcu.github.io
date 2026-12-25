@@ -58,7 +58,7 @@ comments: false
   <li data-i18n="offers.item3">An atelier for large mandalas with layers, worked on over several days.</li>
   <li data-i18n="offers.item4">Guided journeys, 80 short cards on the ideas of Carl Jung, and articles about circles around the world.</li>
   <li data-i18n="offers.item5">Badges and a weekly goal of your own. Missed days are never counted against you.</li>
-  <li data-i18n="offers.item6">An optional Mandalog Plus (monthly, yearly with a free trial, or lifetime) with the whole archive, insights, detailed patterns, print-ready posters and more.</li>
+  <li data-i18n="offers.item6">An optional Mandalog Plus (monthly, yearly with a free trial, or lifetime) with the whole archive, a month side by side, insights, the card library, all journeys and articles, detailed patterns, print-ready posters and encrypted backup files.</li>
 </ul>
   <p data-i18n="offers.note">Mandalog is a practice of self-reflection. It does not take the place of therapy.</p>
 </div>

@@ -22,7 +22,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <h2 data-i18n="privacy.section2">2. Data we collect</h2>
 
-<p data-i18n="privacy.none">We do not collect any personal data. Mandalog has no account, no server of its own, no advertising, no analytics and no crash reporting service. We cannot see your drawings, your notes, your feelings or how you use the app. Nothing you make is sent to an AI service.</p>
+<p data-i18n="privacy.none">We do not collect any personal data. Mandalog has no account, no server of its own and no advertising, and we use no analytics and no crash reporting service. We cannot see your drawings, your notes, your feelings or how you use the app. Nothing you make is sent to an AI service.</p>
 
 <h2 data-i18n="privacy.section3">3. Data stored on your device</h2>
 
@@ -42,7 +42,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <ul>
   <li data-i18n="privacy.leave1">Encrypted backup file: you can save your journal as a file, encrypted with a password you choose. You pick where it is saved. We never receive the file or the password, and nobody can open the file without the password, including us.</li>
-  <li data-i18n="privacy.leave2">Exported pictures and PDFs: these are ordinary files without encryption. They go only to the place, app or person you choose, and may include titles, notes and feelings if you export them in a booklet or a PDF to share.</li>
+  <li data-i18n="privacy.leave2">Exported pictures and PDFs: these are ordinary files without encryption. They go only to the place, app or person you choose, and pictures show your drawing. PDF pages always show the date, and also titles, notes, feelings and tags if you choose to include your words.</li>
   <li data-i18n="privacy.leave3">What happens to a file after that depends on the service you chose, under its own privacy policy.</li>
 </ul>
 
@@ -58,6 +58,8 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <p data-i18n="privacy.purchases1">Mandalog Plus is sold through the App Store and Google Play. Payment, billing and your purchase history are handled by Apple or Google under their own privacy policies; we never receive your payment details. The app asks the store whether Plus is active and sends it nothing from your journal.</p>
 
+<p data-i18n="privacy.purchases3">On Android, Google's billing library, which the app needs for purchases, may send Google technical information about how the library works, even if you never buy anything. It gets nothing from your journal.</p>
+
 <p data-i18n="privacy.purchases2">Apple and Google give developers summary figures such as downloads and sales and, if you agreed to it in your device settings, technical crash data. These do not contain anything from your journal.</p>
 
 <h2 data-i18n="privacy.section7">7. Children</h2>
@@ -67,7 +69,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 <h2 data-i18n="privacy.section8">8. Your choices</h2>
 
 <ul>
-  <li data-i18n="privacy.choice1">You can delete single mandalas, or everything at once with "Delete everything" in Settings. Deleting the app also deletes its data from the device.</li>
+  <li data-i18n="privacy.choice1">You can delete single mandalas, or everything at once with "Delete everything" in Settings. Your settings, including the weekly goal, stay until you delete the app. Deleting the app also deletes its data from the device.</li>
   <li data-i18n="privacy.choice2">Files you saved or shared outside the app are yours to keep or delete; the app cannot reach them.</li>
   <li data-i18n="privacy.choice3">You can turn off the reminder and the app lock at any time.</li>
   <li data-i18n="privacy.choice4">Because we hold no data about you, we have nothing to show, correct or hand over on request. You are welcome to write to us with any question about it.</li>
