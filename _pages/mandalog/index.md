@@ -44,7 +44,7 @@ comments: false
       <div class="fw-card">
         <div class="fw-card-icon fw-card-icon-yellow">{% include svg-icon.html name="shield" size="22" %}</div>
         <h5 data-i18n="feature.private.title">Private by design</h5>
-        <p data-i18n="feature.private.body">No account, no ads, no analytics. You can lock the app and keep an encrypted backup file of your own.</p>
+        <p data-i18n="feature.private.body">No account needed. Drawings and notes stay on your device; ads never see them, and Plus has none. You can lock the app and keep an encrypted backup file of your own.</p>
       </div>
     </div>
   </div>

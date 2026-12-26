@@ -22,7 +22,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <h2 data-i18n="privacy.section2">2. Data we collect</h2>
 
-<p data-i18n="privacy.none">We do not collect any personal data. Mandalog has no account, no server of its own and no advertising, and we use no analytics and no crash reporting service. We cannot see your drawings, your notes, your feelings or how you use the app. Nothing you make is sent to an AI service.</p>
+<p data-i18n="privacy.none">We do not collect your drawings, your notes, your feelings or your tags, and we cannot see them. Mandalog has no account and no server of its own, and we use no analytics service. Nothing you make is sent to an AI service. Two services from Google receive technical data from the app: AdMob for the ads in the free version, and Firebase Crashlytics for crash reports. Sections 6 and 7 explain both.</p>
 
 <h2 data-i18n="privacy.section3">3. Data stored on your device</h2>
 
@@ -54,7 +54,21 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
   <li data-i18n="privacy.perm3">Adding to photos (iPhone and iPad, optional): only to save a picture you exported. The app cannot see your photos.</li>
 </ul>
 
-<h2 data-i18n="privacy.section6">6. Purchases</h2>
+<h2 data-i18n="privacy.sectionAds">6. Ads</h2>
+
+<p data-i18n="privacy.ads1">The free version shows a few ads from Google AdMob. With Mandalog Plus there are none. Before your first mandala is saved, the app does not contact the ad service.</p>
+
+<p data-i18n-html="privacy.ads2">We ask only for ads that are not personalized, and the app does not ask to track you across other apps. On Android it does not use your advertising ID. To deliver and measure ads and to prevent abuse, Google may process technical data such as your IP address and the approximate location derived from it, your device and app version, and how you interact with an ad. Google explains this in its <a href="https://policies.google.com/technologies/partner-sites">notice for apps that use its services</a>.</p>
+
+<p data-i18n="privacy.ads3">Your drawings, notes, feelings and tags are never passed to the ad service. Where the law requires it, for example in the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent first; you can change your answer under "Ad preferences" in Settings.</p>
+
+<h2 data-i18n="privacy.sectionCrash">7. Crash reports</h2>
+
+<p data-i18n="privacy.crash1">If the app crashes, it sends a report to Firebase Crashlytics (Google) so we can fix the bug. A report contains where in the code the crash happened, the app version, the device model and operating system version, and a random installation identifier that Firebase creates for the app. It contains nothing from your journal.</p>
+
+<p data-i18n="privacy.crash2">Crash reports are used only to fix crashes, not for advertising. Firebase keeps them for 90 days. Firebase Analytics is turned off.</p>
+
+<h2 data-i18n="privacy.section6">8. Purchases</h2>
 
 <p data-i18n="privacy.purchases1">Mandalog Plus is sold through the App Store and Google Play. Payment, billing and your purchase history are handled by Apple or Google under their own privacy policies; we never receive your payment details. The app asks the store whether Plus is active and sends it nothing from your journal.</p>
 
@@ -62,21 +76,21 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <p data-i18n="privacy.purchases2">Apple and Google give developers summary figures such as downloads and sales and, if you agreed to it in your device settings, technical crash data. These do not contain anything from your journal.</p>
 
-<h2 data-i18n="privacy.section7">7. Children</h2>
+<h2 data-i18n="privacy.section7">9. Children</h2>
 
-<p data-i18n="privacy.children">Mandalog does not collect personal data from anyone, including children. In-app purchases are subject to the parental controls of the App Store and Google Play.</p>
+<p data-i18n="privacy.children">Mandalog is not directed at children under 13, and we ask nobody for personal data. Ads are limited to content suitable for all ages. In-app purchases are subject to the parental controls of the App Store and Google Play.</p>
 
-<h2 data-i18n="privacy.section8">8. Your choices</h2>
+<h2 data-i18n="privacy.section8">10. Your choices</h2>
 
 <ul>
   <li data-i18n="privacy.choice1">You can delete single mandalas, or everything at once with "Delete everything" in Settings. Your settings, including the weekly goal, stay until you delete the app. Deleting the app also deletes its data from the device.</li>
   <li data-i18n="privacy.choice2">Files you saved or shared outside the app are yours to keep or delete; the app cannot reach them.</li>
   <li data-i18n="privacy.choice3">You can turn off the reminder and the app lock at any time.</li>
-  <li data-i18n="privacy.choice4">Because we hold no data about you, we have nothing to show, correct or hand over on request. You are welcome to write to us with any question about it.</li>
+  <li data-i18n="privacy.choice4">We hold no data that we could connect to you: crash reports carry only a random identifier. You are welcome to write to us with any question or request about your data.</li>
 </ul>
 
-<h2 data-i18n="privacy.section9">9. Changes to this policy</h2>
+<h2 data-i18n="privacy.section9">11. Changes to this policy</h2>
 
 <p data-i18n="privacy.changes">If Mandalog's handling of data changes, we will update this page with a new effective date.</p>
 
-<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span data-i18n="privacy.effectiveDate">December 25, 2026</span></p>
+<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span data-i18n="privacy.effectiveDate">December 27, 2026</span></p>
