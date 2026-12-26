@@ -22,7 +22,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <h2 data-i18n="privacy.section2">2. Data we collect</h2>
 
-<p data-i18n="privacy.none">We do not collect your drawings, your notes, your feelings or your tags, and we cannot see them. Mandalog has no account and no server of its own, and we use no analytics service. Nothing you make is sent to an AI service. Two services from Google receive technical data from the app: AdMob for the ads in the free version, and Firebase Crashlytics for crash reports. Sections 6 and 7 explain both.</p>
+<p data-i18n="privacy.none">We do not collect your drawings, your notes, your feelings or your tags, and we cannot see them. Mandalog has no account and no server of its own, and we use no analytics service. Nothing you make is sent to an AI service. Two services from Google receive technical data from the app: AdMob for the ads in the free version, and Firebase Crashlytics for crash reports. In the Huawei AppGallery version the ads come from Huawei's Petal Ads instead of AdMob. Sections 6 and 7 explain them.</p>
 
 <h2 data-i18n="privacy.section3">3. Data stored on your device</h2>
 
@@ -62,6 +62,8 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <p data-i18n="privacy.ads3">Your drawings, notes, feelings and tags are never passed to the ad service. Where the law requires it, for example in the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent first; you can change your answer under "Ad preferences" in Settings.</p>
 
+<p data-i18n-html="privacy.ads4">The version from Huawei AppGallery does not contain Google AdMob. Its ads come from Huawei's Petal Ads, again requested as not personalized. Huawei may process similar technical data for the same purposes under <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">its own privacy policy</a>. This version shows no ads when the device appears to be in the European Economic Area, the United Kingdom or Switzerland; it tells this from the country of the mobile network and SIM card and from the device's language and time zone settings.</p>
+
 <h2 data-i18n="privacy.sectionCrash">7. Crash reports</h2>
 
 <p data-i18n="privacy.crash1">If the app crashes, it sends a report to Firebase Crashlytics (Google) so we can fix the bug. A report contains where in the code the crash happened, the app version, the device model and operating system version, and a random installation identifier that Firebase creates for the app. It contains nothing from your journal.</p>
@@ -70,7 +72,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <h2 data-i18n="privacy.section6">8. Purchases</h2>
 
-<p data-i18n="privacy.purchases1">Mandalog Plus is sold through the App Store and Google Play. Payment, billing and your purchase history are handled by Apple or Google under their own privacy policies; we never receive your payment details. The app asks the store whether Plus is active and sends it nothing from your journal.</p>
+<p data-i18n="privacy.purchases1">Mandalog Plus is sold through the App Store, Google Play and Huawei AppGallery. Payment, billing and your purchase history are handled by Apple, Google or Huawei under their own privacy policies; we never receive your payment details. The app asks the store whether Plus is active and sends it nothing from your journal.</p>
 
 <p data-i18n="privacy.purchases3">On Android, Google's billing library, which the app needs for purchases, may send Google technical information about how the library works, even if you never buy anything. It gets nothing from your journal.</p>
 
@@ -78,7 +80,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <h2 data-i18n="privacy.section7">9. Children</h2>
 
-<p data-i18n="privacy.children">Mandalog is not directed at children under 13, and we ask nobody for personal data. Ads are limited to content suitable for all ages. In-app purchases are subject to the parental controls of the App Store and Google Play.</p>
+<p data-i18n="privacy.children">Mandalog is not directed at children under 13, and we ask nobody for personal data. Ads are limited to content suitable for all ages. In-app purchases are subject to the parental controls of the App Store, Google Play and AppGallery.</p>
 
 <h2 data-i18n="privacy.section8">10. Your choices</h2>
 

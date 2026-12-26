@@ -40,11 +40,11 @@ subtitle_tr: Mandalog kullanım kuralları.
 
 <p data-i18n="terms.plus1">Mandalog Plus is optional. It is offered as a monthly subscription, a yearly subscription with a free trial for eligible new subscribers, and a one-time lifetime purchase. Prices are shown in the app and in the store before you buy.</p>
 
-<p data-i18n="terms.plus2">Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends. If you cancel at least 24 hours before the free trial ends, you will not be charged. You can manage or cancel subscriptions in your App Store or Google Play account settings.</p>
+<p data-i18n="terms.plus2">Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends. If you cancel at least 24 hours before the free trial ends, you will not be charged. You can manage or cancel subscriptions in your App Store, Google Play or AppGallery account settings.</p>
 
 <p data-i18n="terms.plus3">The lifetime purchase does not end a running subscription; cancel that one in your store account. A purchase made in one store does not open Plus on the other platform.</p>
 
-<p data-i18n="terms.plus4">Payments, renewals, cancellations and refunds are handled by Apple or Google and are subject to their policies. You can restore earlier purchases on the Mandalog Plus page with "Restore purchases".</p>
+<p data-i18n="terms.plus4">Payments, renewals, cancellations and refunds are handled by Apple, Google or Huawei and are subject to their policies. You can restore earlier purchases on the Mandalog Plus page with "Restore purchases".</p>
 
 <h2 data-i18n="terms.section6">6. Your data</h2>
 
