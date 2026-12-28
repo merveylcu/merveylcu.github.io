@@ -20,6 +20,7 @@ comments: false
   <div class="fw-hero-actions">
     <a href="https://apps.apple.com/app/id6767936033" class="fw-btn-primary" data-i18n="hero.appstore">Download on the App Store</a>
     <a href="https://play.google.com/store/apps/details?id=com.merveylcu.flipwordy" class="fw-btn-primary" data-i18n="hero.googleplay">Get it on Google Play</a>
+    <a href="https://appgallery.huawei.com/app/C120000685" class="fw-btn-primary" data-i18n="hero.appgallery">Explore it on AppGallery</a>
     <a href="/flipwordy/support" class="fw-btn-outline" data-i18n="hero.support">Get Support</a>
     <a href="/flipwordy/privacy" class="fw-btn-outline" data-i18n="hero.privacy">Privacy Policy</a>
     <a href="/flipwordy/terms" class="fw-btn-outline" data-i18n="hero.terms">Terms of Use</a>
