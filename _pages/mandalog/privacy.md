@@ -62,7 +62,7 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <p data-i18n="privacy.ads3">Your drawings, notes, feelings and tags are never passed to the ad service. Where the law requires it, for example in the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent first; you can change your answer under "Ad preferences" in Settings.</p>
 
-<p data-i18n-html="privacy.ads4">The version from Huawei AppGallery does not contain Google AdMob. Its ads come from Huawei's Petal Ads, again requested as not personalized. Huawei may process similar technical data for the same purposes under <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">its own privacy policy</a>. This version shows no ads when the device appears to be in the European Economic Area, the United Kingdom or Switzerland; it tells this from the country of the mobile network and SIM card and from the device's language and time zone settings.</p>
+<p data-i18n-html="privacy.ads4">The version from Huawei AppGallery does not contain Google AdMob. Its ads come from Huawei's Petal Ads, again requested as not personalized. For the same purposes, Huawei may process technical data such as your device's advertising identifier (OAID), your IP address and the approximate location derived from it, your device, operating system and app version, and how you interact with an ad, under <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">its own privacy policy</a>. This version shows no ads when the device appears to be in the European Economic Area, the United Kingdom or Switzerland; it tells this from the country of the mobile network and SIM card and from the device's language and time zone settings.</p>
 
 <h2 data-i18n="privacy.sectionCrash">7. Crash reports</h2>
 
@@ -95,4 +95,4 @@ subtitle_tr: Mandalog verilerinizi nasıl işler?
 
 <p data-i18n="privacy.changes">If Mandalog's handling of data changes, we will update this page with a new effective date.</p>
 
-<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span data-i18n="privacy.effectiveDate">December 27, 2026</span></p>
+<p><strong data-i18n="privacy.effectiveLabel">Effective date:</strong> <span data-i18n="privacy.effectiveDate">December 29, 2026</span></p>
