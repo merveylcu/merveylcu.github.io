@@ -33,7 +33,7 @@
       "privacy.partner6": "Bildirimler Google'ın Firebase Cloud Messaging hizmetinden, iPhone'da ayrıca Apple'ın bildirim hizmetinden geçer. İçlerinde ad ve alışkanlık yer alır.",
       "privacy.s4": "4. Kullanım istatistikleri ve çökme raporları",
       "privacy.stats1": "Dayling, hangi özelliklerin işe yaradığını anlamak ve çökmeleri düzeltmek için Google'ın Firebase Analytics ve Firebase Crashlytics hizmetlerini kullanır.",
-      "privacy.stats2": "İstatistikler \"alışkanlık tamamlandı\" veya \"Pro sayfası gösterildi\" gibi olaylardır. Yanlarında odak alanı, alışkanlık türü, izin günü için seçilen neden (seyahat, hastalık, yoğunluk, diğer) ya da satın alınan ürün gibi basit seçimler bulunur. Alışkanlık adı veya yazdığınız bir metin hiçbir zaman yer almaz.",
+      "privacy.stats2": "İstatistikler \"alışkanlık tamamlandı\" veya \"Pro sayfası gösterildi\" gibi olaylardır. Yanlarında odak alanı, alışkanlık türü ya da satın alınan ürün gibi basit seçimler bulunur. Alışkanlık adı veya yazdığınız bir metin hiçbir zaman yer almaz.",
       "privacy.stats3": "Google bunlara teknik veriler ekler: rastgele bir uygulama kimliği, cihaz modeli, sistem ve uygulama sürümü, dil ve IP adresinden çıkarılan yaklaşık konum.",
       "privacy.stats4": "Çökme raporu, çökmenin kodun neresinde olduğunu, cihaz modelini, sürümleri ve rastgele bir kimliği içerir.",
       "privacy.stats5": "Reklam kimliğinizi kullanmayız ve bu verileri reklam için kullanmayız.",

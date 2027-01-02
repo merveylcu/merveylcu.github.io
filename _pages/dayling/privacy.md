@@ -54,7 +54,7 @@ subtitle_tr: Dayling verilerinizi nasıl işler?
 <p data-i18n="privacy.stats1">Dayling uses Firebase Analytics and Firebase Crashlytics from Google to learn which features help and to fix crashes.</p>
 
 <ul>
-  <li data-i18n="privacy.stats2">Statistics are events such as "habit completed" or "Pro page shown", with simple choices such as the focus area, the type of habit, the reason chosen for a day off (travel, sick, busy, other) or the product bought. They never contain the name of a habit or anything you typed.</li>
+  <li data-i18n="privacy.stats2">Statistics are events such as "habit completed" or "Pro page shown", with simple choices such as the focus area, the type of habit or the product bought. They never contain the name of a habit or anything you typed.</li>
   <li data-i18n="privacy.stats3">Google adds technical data: a random app identifier, device model, system and app version, language, and an approximate location derived from the IP address.</li>
   <li data-i18n="privacy.stats4">A crash report contains where in the code the crash happened, the device model, the versions and a random identifier.</li>
 </ul>
