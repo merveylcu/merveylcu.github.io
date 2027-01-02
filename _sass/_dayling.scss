@@ -1,0 +1,56 @@
+// ============================================================
+// Dayling — the app's pastels, warm ink and the owl's violet on its own pages
+// (layout and type are inherited from the site)
+// ============================================================
+
+body[data-page-url^="/dayling"] {
+  --fw-primary:          #5B4A8A;
+  --fw-primary-soft:     #F4EEFF;
+  --fw-primary-light:    #E3DDF7;
+  --fw-mint:             #CDEFE0;
+  --fw-mint-soft:        #E6F7F0;
+  --fw-bg:               #FFF9F2;
+  --fw-surface-soft:     #F6F0E9;
+  --fw-text:             #3D3A36;
+  --fw-muted:            #6B6761;
+  --fw-border:           #E7E2DB;
+  --fw-hero-text:        #3D3A36;
+  --fw-hero-muted:       rgba(61, 58, 54, 0.88);
+  --fw-hero-shadow:      0 10px 24px rgba(91, 74, 138, 0.14);
+  --fw-hero-background:  linear-gradient(135deg, #FCE9A8 0%, #E3DDF7 100%);
+}
+
+html[data-theme="dark"] body[data-page-url^="/dayling"] {
+  --fw-primary:          #C9BDF0;
+  --fw-primary-soft:     #332E45;
+  --fw-primary-light:    #453E5E;
+  --fw-mint:             #8FC2AC;
+  --fw-mint-soft:        #26362F;
+  --fw-bg:               #1C1A18;
+  --fw-surface:          #262320;
+  --fw-surface-soft:     #302C28;
+  --fw-text:             #F3EEE7;
+  --fw-muted:            #BDB6AD;
+  --fw-border:           #3E3934;
+  --fw-hero-text:        #3D3A36;
+  --fw-hero-muted:       rgba(61, 58, 54, 0.88);
+  --fw-hero-background:  linear-gradient(135deg, #FCE9A8 0%, #E3DDF7 100%);
+}
+
+body[data-page-url^="/dayling"] .fw-card-icon-mint   { color: #2F6B54; }
+body[data-page-url^="/dayling"] .fw-card-icon-yellow { background: #FFF0C2; color: #7A5A00; }
+html[data-theme="dark"] body[data-page-url^="/dayling"] .fw-card-icon-mint   { color: #8FC2AC; }
+html[data-theme="dark"] body[data-page-url^="/dayling"] .fw-card-icon-yellow { background: #3A331F; color: #D9C77E; }
+
+body[data-page-url^="/dayling"] a:hover { color: #3F3166; }
+html[data-theme="dark"] body[data-page-url^="/dayling"] a:hover { color: #E3DDF7; }
+
+body[data-page-url^="/dayling"] .dl-soon {
+  flex-basis: 100%;
+  color: var(--fw-hero-text);
+  font-weight: 700;
+}
+
+.fw-project-card-dayling .fw-project-card-cover {
+  background: linear-gradient(135deg, #FCE9A8 0%, #E3DDF7 100%);
+}

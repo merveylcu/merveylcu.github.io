@@ -21,6 +21,10 @@ Merveylcu GitHub Pages sitesi. Ana sayfa kişisel profil alanını, `FlipWordy` 
 | Mandalog Privacy Policy | `/mandalog/privacy` |
 | Mandalog Terms of Use | `/mandalog/terms` |
 | Mandalog Support | `/mandalog/support` |
+| Dayling | `/dayling/` |
+| Dayling Privacy Policy | `/dayling/privacy` |
+| Dayling Terms of Use | `/dayling/terms` |
+| Dayling Support | `/dayling/support` |
 
 ## Özellikler
 

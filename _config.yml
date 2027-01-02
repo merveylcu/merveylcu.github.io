@@ -23,6 +23,9 @@ authors:
 # Contact address on the Mandalog pages
 mandalog_email: "merveylcu@gmail.com"
 
+# Contact address on the Dayling pages
+dayling_email: "merveylcu@gmail.com"
+
 # Plugins
 plugins:
   - jekyll-paginate
@@ -77,3 +80,7 @@ defaults:
       path: "_pages/mandalog"
     values:
       image: /assets/images/mandalog_logo.png
+  - scope:
+      path: "_pages/dayling"
+    values:
+      image: /assets/images/dayling_logo.png
